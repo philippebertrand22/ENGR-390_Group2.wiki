@@ -1,1 +1,22 @@
 Welcome to the ENGR-390_Group2 wiki!
+
+
+**Getting ESP32 to work on your computer**
+   
+
+ESP32 comes from a Chinesse company called Espressif
+
+1. Drivers just so that your computer recognizes the ESP32. 
+Had to do device manager/right click on the device that wasn't recognized/update driver and manually direct it to the files I downloaded:
+https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
+
+2. Install git:
+https://git-scm.com/downloads
+
+3. In VScode install the following extensions:
+-Espressif IDF
+-Python (if you do Terminal/New Terminal and write python, I still had to install python from the microsoft store. Worked after that)
+-Github Pull Requests and Issues
+
+4. Follow this guide to get a basic blink example to work. 
+Used ESP32 Chip (Via ESP USB Bridge) and UART to flash
