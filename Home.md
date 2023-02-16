@@ -21,4 +21,6 @@ https://git-scm.com/downloads
 -Github Pull Requests and Issues
 
 4. Follow this guide to get a basic blink example to work. 
-Used ESP32 Chip (Via ESP USB Bridge) and UART to flash
+Used ESP32 Chip (Via ESP USB Bridge) and UART to flash:
+
+https://github.com/espressif/vscode-esp-idf-extension/blob/1b851f044c0b4e484cf8095311b162fc72eac808/docs/tutorial/basic_use.md
