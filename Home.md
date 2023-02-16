@@ -15,7 +15,7 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 https://git-scm.com/downloads
 
 3. In VScode install the following extensions:
--Espressif IDF
+-Espressif IDF (Had to install the 5.0 version specifically)
 -Python (if you do Terminal/New Terminal and write python, I still had to install python from the microsoft store. Worked after that)
 -Github Pull Requests and Issues
 
