@@ -1,12 +1,12 @@
 Welcome to the ENGR-390_Group2 wiki!
 
 
-**Getting ESP32 to work on your computer**
+## Getting ESP32 to work on your computer
    
 
-ESP32 comes from a Chinesse company called Espressif
+ ESP32 comes from a Chinesse company called Espressif
 
-1. Drivers just so that your computer recognizes the ESP32. 
+1. Install drivers just so that your computer recognizes the ESP32. 
 Had to do device manager/right click on the device that wasn't recognized/update driver and manually direct it to the files I downloaded:
 https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
