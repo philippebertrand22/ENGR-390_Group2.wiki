@@ -23,6 +23,7 @@ https://git-scm.com/downloads
 * Github Pull Requests and Issues
 * Python (if you do Terminal/New Terminal and write python, should get something.
 * C/C++ Once you do that, make sure to follow all of these steps: https://code.visualstudio.com/docs/cpp/config-mingw
+* PlatformIO
 
 I still had to install python from the microsoft store. Worked after that
 
