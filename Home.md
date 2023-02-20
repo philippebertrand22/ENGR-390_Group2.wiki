@@ -21,7 +21,8 @@ https://git-scm.com/downloads
 
 * Espressif IDF (Had to install the 5.0 version specifically) https://github.com/espressif/vscode-esp-idf-extension/blob/master/docs/tutorial/install.md
 * Github Pull Requests and Issues
-* Python (if you do Terminal/New Terminal and write python, should get something. 
+* Python (if you do Terminal/New Terminal and write python, should get something.
+* C/C++ Once you do that, make sure to follow all of these steps: https://code.visualstudio.com/docs/cpp/config-mingw
 
 I still had to install python from the microsoft store. Worked after that
 
