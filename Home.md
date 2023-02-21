@@ -31,7 +31,7 @@ I still had to install python from the microsoft store. Worked after that
 
 **Start a new project**
 * Click the PlatformIO button on left (alien thingy)
-* + New Project
+* New Project
 * Espressif ESP32 Dev Module
 
 * The code is in src/main
