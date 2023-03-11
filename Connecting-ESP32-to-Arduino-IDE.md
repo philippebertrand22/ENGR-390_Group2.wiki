@@ -1,4 +1,13 @@
-In **Arduino IDE**, go to:
+### If your computer does not recognize it when you plug it in
+
+**Install drivers so that your computer recognizes the ESP32.**
+
+One of my computer already had the working driver. Found in device manager/ports/Silicon Labs CP210x...
+
+On another had to do device manager/right click on the device that wasn't recognized/update driver and manually direct it to the files I downloaded:
+https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
+
+### In Arduino IDE
 * File / Preferences
 * Additional boards manager URL
 
