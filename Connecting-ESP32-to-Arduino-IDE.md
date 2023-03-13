@@ -21,4 +21,14 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 * Install **esp32 by Espressif Systems**
 * Go to Tools > Board > esp32 > **ESP32-WROOM-DA Module**
 
+### Libraries
+
+1. Tools > Manage Libraries
+2. Search & install **sparkfun LSM9DS1**
+3. Search & install **TinyGPSPlus**
+4. Search & install **EspSoftwareSerial**
+5. Search & install **ESP32_Pinoo**
+6. Search & install **firebase arduino client library esp32**
+
+
 
