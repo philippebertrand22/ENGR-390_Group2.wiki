@@ -29,6 +29,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 4. Search & install **EspSoftwareSerial**
 5. Search & install **ESP32_Pinoo**
 6. Search & install **firebase arduino client library esp32**
+7. Search & install **PulseSensor**
 
 
 
